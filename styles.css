@@ -366,3 +366,16 @@ nav a { padding-inline: .7rem; }
   }
   .credential-card { align-content: start; }
 }
+
+.writing { margin-bottom: 0; }
+.writing a { height: 100%; }
+.writing a:hover { border-color: var(--teal); }
+.contact { display: grid; gap: 1.5rem; align-items: center; }
+.contact-profiles { padding-block-start: 1rem; border-block-start: 1px solid #45646d; }
+.contact-profiles h3 { margin: 0 0 .75rem; }
+.contact-profiles .social { margin-top: 0; }
+@media (min-width: 44rem) {
+  .writing { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+  .contact-profiles { padding-block-start: 0; padding-inline-start: 1.5rem; border-block-start: 0; border-inline-start: 1px solid #45646d; }
+}
