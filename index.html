@@ -1,1256 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MD Reaz Uddin | Portfolio </title>
-    <meta name="description" content="Deputy Manager in Performance Reporting (OSS) specializing in business intelligence, KPI analytics, SQL, Apache Superset, Power BI, and reporting automation">
-    <link rel="icon" href="https://img.icons8.com/color/48/000000/microsoft-excel.png">
- 
-    <style>
-    /* General Transition & Background */
-        :root {
-            --primary: #0e6868;
-            --secondary: #ecf0f1;
-            --dark: #2c3e50;
-            --light: #ecf0f1;
-            --accent: #e74c3c;
-            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            --medium-green: #00ab6c;
-            --medium-dark-green: #007a4f;
-            --purple: #9b59b6;
-            --orange: #e67e22;
-            --yellow: #f1c40f;
-            --blue: #3498db;
-            --light-blue: #a3c8f7;
-            --dark-blue: #2980b9;
-            --sky-blue: #00a9e0;
-            --light-green: #a8e6a1;
-            --dark-green: #006400;
-            --lime-green: #32cd32;
-            --olive-green: #808000;
-            --gray-dark: #34495e;
-            --gray-medium: #95a5a6;
-            --gray-light: #bdc3c7;
-            --mint: #98ff98;
-            --charcoal: #36454f;
-            --border-radius: 8px;
-            --border-light: 1px solid #bdc3c7;
-            --transition: all 0.4s ease;
-            --glass-bg: rgba(255, 255, 255, 0.15);
-            --glass-blur: blur(10px);
-            --glass-border: rgba(255, 255, 255, 0.3);
-            --heading-glow: rgba(0, 171, 108, 0.2);
-            --light-green: #e9f8f0;
-            --primary-light: #d0ecf8;
-        }
-        
-        /* Experience Section Container */
-        .experience-item {
-            margin-bottom: 2rem;
-            padding: 1.5rem;
-            border-radius: var(--border-radius);
-            background: var(--glass-bg);
-            backdrop-filter: var(--glass-blur);
-            border: 1px solid var(--glass-border);
-            box-shadow: 0 8px 16px #0000009e;
-            transform: translateY(20px);
-            opacity: 0;
-            animation: fadeInUp 0.6s ease forwards;
-            transition: var(--transition);
-        }
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1c2c"><title>MD Reaz Uddin | BI & Analytics Leadership</title><meta name="description" content="MD Reaz Uddin — Deputy Manager, Performance Reporting (OSS) at Summit Communications. Business intelligence, KPI governance, analytics leadership and automation."><link rel="canonical" href="https://iammdreazuddin.github.io/"><meta property="og:title" content="MD Reaz Uddin | BI & Analytics Leadership"><meta property="og:description" content="Turning complex operational data into clear business direction."><meta property="og:type" content="website"><meta property="og:url" content="https://iammdreazuddin.github.io/"><meta property="og:image" content="https://iammdreazuddin.github.io/assets/reaz-uddin.png"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="nav-wrap"><a class="brand" href="#home" aria-label="MD Reaz Uddin home"><span class="brand-mark">R.</span><span>REAZ UDDIN<small>BI & ANALYTICS</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button><nav id="navigation" aria-label="Main navigation"><a href="#about">Profile</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#professional-development">Credentials</a><a href="#articles">Writing</a><a class="nav-contact" href="#contact">Let’s connect</a></nav></div></header><main id="main"><div class="hero-shell" id="home"><section class="hero"><div class="hero-copy"><p class="eyebrow">Business intelligence · Performance analytics</p><h1>Clarity in data.<br><em>Confidence</em><br>in decisions.</h1><p class="hero-intro">I’m <strong>MD Reaz Uddin.</strong> I connect operational data, practical automation and executive insight to help teams make better decisions.</p><p class="role">Deputy Manager — Performance Reporting (OSS)<br><span>Summit Communications Ltd.</span></p><div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a class="button secondary" href="#contact">Get in touch</a></div></div><figure class="portrait"><img src="assets/reaz-uddin.png" alt="MD Reaz Uddin wearing a navy suit and tie" width="873" height="742" fetchpriority="high"><figcaption><span>MD REAZ UDDIN</span><span>Analytics. Automation. Leadership.</span></figcaption></figure></section><div class="proof-strip"><div><strong>7+</strong><span>Years in analytics & reporting</span></div><div><strong>300+</strong><span>Colleagues trained</span></div><div><strong>2026</strong><span>Promoted to Deputy Manager</span></div><div><strong>MSc</strong><span>Applied Statistics & Data Science</span></div></div></div><div class="content-wrap"><section id="about" class="about-section">
+            <p class="eyebrow">The professional behind the data</p><h2>Professional profile</h2>
 
-        /* Animation Delay Per Item (optional for staggered effect) */
-        .experience-item:nth-child(1) {
-            animation-delay: 0.1s;
-        }
-        .experience-item:nth-child(2) {
-            animation-delay: 0.2s;
-        }
-        .experience-item:nth-child(3) {
-            animation-delay: 0.3s;
-        }
-
-        /* Header */
-        .experience-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 0.75rem;
-        }
-
-        .experience-title {
-            font-weight: 700;
-            font-size: 1.2rem;
-            color: var(--dark);
-        }
-
-        .experience-company {
-            color: var(--primary);
-            font-style: italic;
-        }
-
-        .experience-duration {
-            color: var(--gray-medium);
-            font-size: 0.9rem;
-        }
-
-        /* Hover Animation */
-        .experience-item:hover {
-            transform: translateY(-4px) scale(1.01);
-            box-shadow: 0 12px 30px rgba(0, 171, 108, 0.1);
-        }
-
-        .experience-company a {
-            color: var(--indigo); /* Or your preferred color */
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-
-        .experience-company a:hover {
-            color: var(--accent); /* Highlight on hover */
-            text-decoration: underline;
-        }
-
-        /* Section Backgrounds */
-        #expertise, #about, #skills, #contact, #education, #projects, #articles {
-            background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(46, 204, 113, 0.1));
-            border-radius: var(--border-radius);
-            padding: 2rem;
-            border-top: 4px solid var(--primary);
-            transition: var(--transition);
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            margin-bottom: 1.5rem;
-        }
-
-        /* New Animations for Experience Section */
-        @keyframes fadeInUp {
-            0% {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-            100% {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Subtle animations for intro paragraphs (added fade-in and delay) */
-        .intro {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            margin-bottom: 1.5rem;
-            opacity: 0;
-            animation: fadeIn 1.2s ease-out forwards;
-        }
-
-        .intro:nth-child(1) {
-            animation-delay: 0.2s;
-        }
-        .intro:nth-child(2) {
-            animation-delay: 0.4s;
-        }
-        .intro:nth-child(3) {
-            animation-delay: 0.6s;
-        }
-
-        /* Title Styles */
-        .profile-section h2 {
-            font-size: 2rem;
-            color: var(--primary);
-            margin-bottom: 1.5rem;
-            text-align: center;
-            position: relative;
-            animation: fadeIn 1s ease-out;
-        }
-
-        /* Responsiveness */
-        @media screen and (max-width: 768px) {
-            .experience-item {
-                padding: 1rem;
-            }
-            .experience-title {
-                font-size: 1rem;
-            }
-            .experience-duration {
-                font-size: 0.8rem;
-            }
-            .profile-section h2 {
-                font-size: 1.5rem;
-            }
-        }
-
-        /* Profile Picture Animation */
-        .profile-picture {
-            width: 150px;
-            height: 150px;
-            margin: 0 auto 1.5rem;
-            border-radius: 50%;
-            border: 5px solid white;
-            box-shadow: 0 10px 25px #0000009e;
-            overflow: hidden;
-            position: relative;
-            transition: all 0.5s ease;
-            animation: float 6s ease-in-out infinite;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-15px); }
-        }
-
-        #profile-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s, filter 0.5s;
-            filter: grayscale(20%);
-        }
-
-        .profile-picture:hover {
-            box-shadow: 0 15px 35px rgba(52, 152, 219, 0.5);
-            border-color: var(--secondary);
-        }
-
-        .profile-picture:hover #profile-img {
-            transform: scale(1.1);
-            filter: grayscale(0%);
-        }
-
-        /* Header Animation */
-        header {
-            background: linear-gradient(135deg, var(--dark), var(--primary));
-            color: white;
-            text-align: center;
-            padding: 3rem 1rem;
-            box-shadow: var(--shadow);
-            position: relative;
-            overflow: hidden;
-            animation: headerEntrance 1s ease-out;
-        }
-
-        @keyframes headerEntrance {
-            from { opacity: 0; transform: translateY(-50px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        header::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: 
-                radial-gradient(circle at 20% 30%, rgba(46, 204, 113, 0.1) 0%, transparent 20%),
-                radial-gradient(circle at 80% 70%, rgba(231, 76, 60, 0.1) 0%, transparent 20%);
-            animation: pulse 15s infinite alternate;
-        }
-
-        @keyframes pulse {
-            0% { opacity: 0.3; }
-            50% { opacity: 0.6; }
-            100% { opacity: 0.3; }
-        }
-
-        /* Tag Animation */
-        .tag {
-            background: rgba(4, 240, 240, 0.329);
-            padding: 0.3rem 0.8rem;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            transition: all 0.3s ease;
-            transform: scale(1);
-            box-shadow: 0 6px 16px #0000009e;
-        }
-
-        .tag:hover {
-            background: rgba(255,255,255,0.3);
-            transform: scale(1.05);
-            box-shadow: 0 5px 15px rgba(255,255,255,0.2);
-        }
-
-        /* Section Entrance Animation */
-        section {
-            background: white;
-            border-radius: 8px;
-            padding: 2rem;
-            margin-bottom: 2rem;
-            box-shadow: var(--shadow);
-            border-top: 3px solid var(--primary);
-            transition: all 0.5s ease;
-            opacity: 0;
-            transform: translateY(20px);
-            animation: fadeInUp 0.8s forwards;
-        }
-
-        @keyframes fadeInUp {
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Delay section animations */
-        section:nth-child(1) { animation-delay: 0.1s; }
-        section:nth-child(2) { animation-delay: 0.2s; }
-        section:nth-child(3) { animation-delay: 0.3s; }
-        section:nth-child(4) { animation-delay: 0.4s; }
-        section:nth-child(5) { animation-delay: 0.5s; }
-        section:nth-child(6) { animation-delay: 0.6s; }
-        section:nth-child(7) { animation-delay: 0.7s; }
-
-
-
-        /* Colorful Skills Section */
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-            justify-content: center;
-        }
-
-        /* Skill card styling */
-        .skill {
-            padding: 0.8rem 1.2rem; /* Add more padding */
-            border-radius: 20px;
-            font-size: 0.9rem;
-            display: flex;
-            justify-content: center; /* Center text horizontally */
-            align-items: center; /* Center text vertically */
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-            color: white;
-            font-weight: 500;
-            box-shadow: 0 4px 8px #0000009e;
-            border: 2px solid rgba(255, 255, 255, 0.2);
-            background: #333; /* Fallback color */
-            background: linear-gradient(135deg, var(--start), var(--end)); /* Dynamic gradient */
-        }
-
-        /* Hover effect */
-        .skill:hover {
-            transform: translateY(-3px) scale(1.05); /* Slight zoom effect */
-            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
-            opacity: 0.9;
-        }
-
-        /* Pulse animation on icons */
-        .skill i {
-            margin-right: 8px;
-            transition: transform 0.3s;
-        }
-
-        .skill:hover i {
-            transform: scale(1.2);
-        }
-
-        /* Animated gradient line */
-        .skill::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
-            transition: all 0.5s ease-out;
-            will-change: left; /* Optimize for the left property */
-        }
-
-        /* Hover gradient effect */
-        .skill:hover::before {
-            left: 100%;
-        }
-
-        /* Dynamic background colors using HSL for 20 children */
-        .skills .skill:nth-child(1) { --start: hsl(0, 80%, 55%); --end: hsl(0, 80%, 45%); }
-        .skills .skill:nth-child(2) { --start: hsl(18, 80%, 55%); --end: hsl(18, 80%, 45%); }
-        .skills .skill:nth-child(3) { --start: hsl(36, 80%, 55%); --end: hsl(36, 80%, 45%); }
-        .skills .skill:nth-child(4) { --start: hsl(54, 80%, 55%); --end: hsl(54, 80%, 45%); }
-        .skills .skill:nth-child(5) { --start: hsl(72, 80%, 55%); --end: hsl(72, 80%, 45%); }
-        .skills .skill:nth-child(6) { --start: hsl(90, 80%, 55%); --end: hsl(90, 80%, 45%); }
-        .skills .skill:nth-child(7) { --start: hsl(108, 80%, 55%); --end: hsl(108, 80%, 45%); }
-        .skills .skill:nth-child(8) { --start: hsl(126, 80%, 55%); --end: hsl(126, 80%, 45%); }
-        .skills .skill:nth-child(9) { --start: hsl(144, 80%, 55%); --end: hsl(144, 80%, 45%); }
-        .skills .skill:nth-child(10) { --start: hsl(162, 80%, 55%); --end: hsl(162, 80%, 45%); }
-        .skills .skill:nth-child(11) { --start: hsl(180, 80%, 55%); --end: hsl(180, 80%, 45%); }
-        .skills .skill:nth-child(12) { --start: hsl(198, 80%, 55%); --end: hsl(198, 80%, 45%); }
-        .skills .skill:nth-child(13) { --start: hsl(216, 80%, 55%); --end: hsl(216, 80%, 45%); }
-        .skills .skill:nth-child(14) { --start: hsl(234, 80%, 55%); --end: hsl(234, 80%, 45%); }
-        .skills .skill:nth-child(15) { --start: hsl(252, 80%, 55%); --end: hsl(252, 80%, 45%); }
-        .skills .skill:nth-child(16) { --start: hsl(270, 80%, 55%); --end: hsl(270, 80%, 45%); }
-        .skills .skill:nth-child(17) { --start: hsl(288, 80%, 55%); --end: hsl(288, 80%, 45%); }
-        .skills .skill:nth-child(18) { --start: hsl(306, 80%, 55%); --end: hsl(306, 80%, 45%); }
-        .skills .skill:nth-child(19) { --start: hsl(324, 80%, 55%); --end: hsl(324, 80%, 45%); }
-        .skills .skill:nth-child(20) { --start: hsl(342, 80%, 55%); --end: hsl(342, 80%, 45%); }
-
-        /* Focus state for accessibility */
-        .skill:focus {
-            outline: none;
-            box-shadow: 0 0 0 4px rgba(0, 0, 255, 0.6); /* Blue focus ring */
-        }
-
-        /* Colorful Project Cards */
-        .project-card {
-            padding: 1.8rem;
-            border-radius: var(--border-radius);
-            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
-            position: relative;
-            overflow: hidden;
-            color: var(--light);
-            border: none;
-            box-shadow: 0 8px 20px #0000009e;
-            background: var(--light-green); /* Light background with a custom green shade */
-        }
-
-        /* Default Left Border */
-        .project-card {
-            border-left: 4px solid transparent;
-        }
-
-        /* Hover Effects */
-        .project-card:hover {
-            transform: translateY(-8px) scale(1.02);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
-            z-index: 2;
-            background: var(--primary-light); /* Change background on hover */
-        }
-
-        /* Gradient Effect on Hover */
-        .project-card::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
-            transition: all 0.6s;
-        }
-
-        /* On Hover: Move Gradient */
-        .project-card:hover::before {
-            left: 100%;
-        }
-
-        /* Heading Styling */
-        .project-card h3 {
-            color: #000000;
-            margin-bottom: 1rem;
-            position: relative;
-            display: inline-block;
-        }
-
-        /* Underline Animation on Hover */
-        .project-card h3::after {
-            content: "";
-            position: absolute;
-            bottom: -8px;
-            left: 0;
-            width: 50px;
-            height: 3px;
-            background: var(--light);
-            transition: all 0.3s;
-        }
-
-        /* Hover Effects for Heading Underline */
-        .project-card:hover h3::after {
-            width: 100%;
-            background: var(--orange); /* Yellow underline on hover */
-        }
-
-        /* Paragraph Styling */
-        .project-card p {
-            color: #000000;
-            margin-bottom: 1.2rem;
-            line-height: 1.6;
-        }
-
-        /* Impact Label Styling */
-        .project-card .impact {
-            background: #213b3afa;
-            display: inline-block;
-            padding: 0.4rem 0.8rem;
-            border-radius: 20px;
-            font-weight: 500;
-            color: var(--light);
-            border: 1px solid #000000;
-        }
-
-
-
-        /* Education Timeline Animation */
-        .education-icon {
-            width: 32px;
-            height: 32px;
-            background: var(--primary);
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: absolute;
-            left: 0;
-            transform: translateX(-50%);
-            transition: all 0.3s ease;
-            box-shadow: 0 3px 10px #0000009e;
-        }
-
-        .education-item:hover .education-icon {
-            background: #e67e22;
-            transform: translateX(-50%) scale(1.1);
-        }
-
-        /* Contact Section Specific Styles */
-        #contact h2 {
-            font-size: 1.6rem;
-            margin-bottom: 1.5rem;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        /* Contact Links Container */
-        .contact-links {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        /* Contact Link Items */
-        .contact-link {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            color: var(--indigo);
-            font-size: 1rem;
-            text-decoration: none;
-            padding: 0.75rem 1rem;
-            border-radius: 8px;
-            background-color: rgba(255, 255, 255, 0.4);
-            backdrop-filter: blur(4px);
-            box-shadow: 0 2px 6px #0000009e;
-            position: relative;
-            transition: all 0.3s ease;
-        }
-
-        /* Icon inside Contact Link */
-        .contact-link i {
-            font-size: 1.1rem;
-            transition: transform 0.3s;
-        }
-
-        /* Hover Effects */
-        .contact-link:hover {
-            color: var(--accent);
-            background-color: rgba(255, 255, 255, 0.8);
-            transform: translateX(4px);
-        }
-
-        .contact-link:hover i {
-            transform: scale(1.2);
-        }
-
-        /* Responsive Enhancements */
-        @media (max-width: 768px) {
-            .contact-link {
-                font-size: 0.95rem;
-                padding: 0.6rem 0.9rem;
-            }
-
-            #contact h2 {
-                font-size: 1.3rem;
-            }
-        }
-
-        /* CTA Button Animation */
-        .cta-btn {
-            display: inline-block;
-            background: white;
-            color: var(--primary);
-            padding: 0.8rem 1.5rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 1rem;
-            transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
-            position: relative;
-            overflow: hidden;
-            z-index: 1;
-        }
-
-        .cta-btn::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 0;
-            height: 100%;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            transition: width 0.5s;
-            z-index: -1;
-        }
-
-        .cta-btn:hover {
-            color: white;
-            transform: translateY(-3px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        .cta-btn:hover::before {
-            width: 100%;
-        }
-
-        /* Footer Animation */
-        footer {
-            text-align: center;
-            padding: 2rem;
-            background: var(--dark);
-            color: white;
-            position: relative;
-        }
-
-        footer::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent), var(--purple), var(--orange));
-            animation: rainbow 5s linear infinite;
-            background-size: 500% 100%;
-        }
-
-        @keyframes rainbow {
-            0% { background-position: 0% 50%; }
-            100% { background-position: 100% 50%; }
-        }
-        
-        /* Make article cards fully clickable */
-        .article-card {
-            display: block;
-            text-decoration: none;
-            color: inherit;
-        }
-
-        /* Style adjustments for the link inside */
-        .article-card .article-link {
-            display: inline-flex;
-            margin-top: 12px;
-            color: var(--medium-green) !important;
-            font-weight: 600;
-            transition: all 0.3s;
-            position: relative;
-        }
-
-        .article-card .article-link::before {
-            content: "";
-            position: absolute;
-            bottom: -2px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--medium-dark-green);
-            transition: width 0.3s;
-        }
-
-        .article-card:hover .article-link {
-            color: var(--medium-dark-green) !important;
-        }
-
-        .article-card:hover .article-link::before {
-            width: 100%;
-        }
-
-        .article-card .article-link::after {
-            content: "→";
-            margin-left: 5px;
-            transition: transform 0.3s;
-        }
-
-        .article-card:hover .article-link::after {
-            transform: translateX(5px);
-        }
-
-        .article-card:active {
-            transform: scale(0.98);  /* Slight shrink effect on click */
-            transition: transform 0.1s;
-        }
-
-        
-
-        /* Article Link Animation */
-        .article-link {
-            display: inline-flex;
-            align-items: center;
-            margin-top: 12px;
-            color: var(--medium-green) !important;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.3s;
-            position: relative;
-        }
-
-        .article-link::before {
-            content: "";
-            position: absolute;
-            bottom: -2px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--medium-dark-green);
-            transition: width 0.3s;
-        }
-
-        .article-link:hover {
-            color: var(--medium-dark-green) !important;
-        }
-
-        .article-link:hover::before {
-            width: 100%;
-        }
-
-        .article-link::after {
-            content: "→";
-            margin-left: 5px;
-            transition: transform 0.3s;
-        }
-
-        .article-link:hover::after {
-            transform: translateX(5px);
-        }
-
-        /* Medium Button Animation */
-        .medium-btn {
-            background: #2c3e50;
-            color: white;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .medium-btn::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
-            transition: all 0.5s;
-        }
-
-        .medium-btn:hover::before {
-            left: 100%;
-        }
-
-        /* Floating Elements Animation */
-        @keyframes floatElement {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-
-        .floating {
-            animation: floatElement 6s ease-in-out infinite;
-        }
-
-        /* Rainbow Text Animation */
-        .rainbow-text {
-            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent), var(--purple), var(--orange));
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            background-size: 300% 100%;
-            animation: rainbow 5s linear infinite;
-        }
-
-        /* Existing styles remain the same below this point */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-            position: relative;
-        }
-        
-        header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-            position: relative;
-        }
-        
-        .tagline {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 0.8rem;
-            margin-top: 1rem;
-        }
-        
-        .container {
-            max-width: 900px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-        
-        h2 {
-            position: relative;
-            color: var(--primary);
-            font-size: 2rem;
-            padding-bottom: 0.5rem;
-            margin-bottom: 1.8rem;
-            display: flex;
-            align-items: center;
-            font-weight: 700;
-            animation: fadeGlow 1.5s ease-in-out both;
-        }
-
-        /* Animated underline */
-        h2::after {
-            content: "";
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            height: 4px;
-            width: 60px;
-            background: linear-gradient(90deg, var(--primary), var(--light-red));
-            border-radius: 4px;
-            animation: slideInUnderline 1s ease-in-out forwards;
-        }
-
-        /* Fade-glow animation */
-        @keyframes fadeGlow {
-            0% {
-                opacity: 0;
-                transform: translateY(10px);
-                text-shadow: none;
-            }
-            100% {
-                opacity: 1;
-                transform: translateY(0);
-                text-shadow: 0 2px 6px var(--heading-glow);
-            }
-        }
-
-        @keyframes slideInUnderline {
-            from {
-                width: 0;
-                opacity: 0;
-            }
-            to {
-                width: 60px;
-                opacity: 1;
-            }
-        }
-
-        h2 i {
-            margin-right: 0.5rem;
-        }
-        
-        h3 {
-            color: var(--dark);
-            margin-bottom: 0.8rem;
-            display: flex;
-            align-items: center;
-        }
-        
-        h3 i {
-            margin-right: 0.5rem;
-            color: var(--primary);
-        }
-        
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-        }
-        
-        .projects {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-        
-        .project-card p {
-            margin-bottom: 0.8rem;
-            color: #000000;
-        }
-        
-        .project-card .impact {
-            font-weight: bold;
-             color: #f1c40f;
-        }
-        
-        /* Articles Section Styling */
-        #articles {
-            background: #fafafa;
-            border-top: 3px solid var(--medium-green);
-        }
-        
-        #articles .project-card {
-            border-left: 4px solid var(--indigo);
-        }
-        
-        #articles .project-card:hover, .tag:hover {
-            box-shadow: 0 8px 25px rgba(0, 171, 108, 0.15);
-        }
-        
-        /* Education Timeline */
-        .education-timeline {
-            position: relative;
-            padding-left: 30px;
-        }
-
-        .education-timeline::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 15px;
-            height: 100%;
-            width: 2px;
-            background: var(--primary);
-            opacity: 0.3;
-        }
-
-        .education-item {
-            position: relative;
-            margin-bottom: 2.5rem;
-            display: flex;
-            align-items: flex-start;
-        }
-
-        /* Education Content Box */
-        .education-content {
-            margin-left: 40px;
-            padding: 1.2rem 1.5rem;
-            border-left: 4px solid var(--primary);
-            border-radius: var(--border-radius);
-            background: var(--light-green); /* Custom variable or fallback */
-            box-shadow: 0 6px 16px #0000009e;
-            transition: all 0.3s ease;
-        }
-
-        /* Optional: On hover, give it a little pop */
-        .education-content:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
-            background: var(--primary-light); /* Lighter variant of --primary if available */
-        }
-
-        .education-item:last-child .education-content {
-            border-bottom: none;
-        }
-
-        .education-item h3 {
-            color: #000000;
-            margin-bottom: 5px;
-            font-size: 1.2rem;
-            font-weight: 600;
-        }
-
-        .education-duration {
-            color: var(--primary);
-            font-size: 0.85rem;
-            font-weight: 500;
-            margin-bottom: 6px;
-        }
-
-        .education-major {
-            color: #972c01;
-            font-size: 0.95rem;
-            margin-bottom: 5px;
-            font-weight: 500;
-        }
-
-        .education-description {
-            color: rgba(0, 0, 0, 0.6);
-            font-size: 0.85rem;
-            font-style: italic;
-            line-height: 1.5;
-        }
-
-        /* Mobile Responsive Adjustments */
-        @media (max-width: 768px) {
-            .education-content {
-                margin-left: 30px;
-                padding: 1rem;
-            }
-        }
-
-
-        
-
-        /* Experience Section Container */
-        .experience-item {
-            margin-bottom: 2rem;
-            padding: 1.5rem;
-            border-radius: 12px;
-            background: var(--glass-bg);
-            backdrop-filter: var(--glass-blur);
-            border: 1px solid var(--glass-border);
-            box-shadow: 0 8px 16px #0000009e;
-            transform: translateY(20px);
-            opacity: 0;
-            animation: fadeInUp 0.6s ease forwards;
-            transition: var(--transition);
-        }
-
-        /* Animation Delay Per Item (optional for staggered effect) */
-        .experience-item:nth-child(1) {
-            animation-delay: 0.1s;
-        }
-        .experience-item:nth-child(2) {
-            animation-delay: 0.2s;
-        }
-        .experience-item:nth-child(3) {
-            animation-delay: 0.3s;
-        }
-
-        /* Header */
-        .experience-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 0.75rem;
-        }
-
-        .experience-title {
-            font-weight: 700;
-            font-size: 1.2rem;
-            color: var(--dark);
-        }
-
-        .experience-company {
-            color: var(--primary);
-            font-style: italic;
-        }
-
-        .experience-duration {
-            color: #666;
-            font-size: 0.9rem;
-        }
-
-        /* Hover Animation */
-        .experience-item:hover {
-            transform: translateY(-4px) scale(1.01);
-            box-shadow: 0 12px 30px rgba(0, 171, 108, 0.1);
-        }
-
-        /* Section Backgrounds */
-        #expertise, #about, #skills, #contact, #education, #projects, #articles {
-            background: linear-gradient(135deg, rgba(52, 152, 219, 0.04), rgba(46, 204, 113, 0.04));
-            border-radius: 14px;
-            padding: 2rem;
-            border-top: 4px solid var(--primary);
-            transition: var(--transition);
-        }
-
-        /* Expertise Items */
-        .expertise-item {
-            background: var(--light-green); /* Use your theme variable or define a light green shade */
-            border-radius: 16px;
-            padding: 1.5rem;
-            margin-bottom: 1.75rem;
-            box-shadow: 0 8px 24px #0000009e;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border-left: 5px solid var(--primary);
-            position: relative;
-        }
-
-        .expertise-item:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
-            background: var(--primary-light); /* Lighter variant of --primary if available */
-        }
-
-        .expertise-item h3 {
-            font-size: 1.15rem;
-            font-weight: 600;
-            color: #000000;
-            margin-bottom: 0.5rem;
-            display: flex;
-            align-items: center;
-        }
-
-        .expertise-item h3 i {
-            color: var(--primary);
-            margin-right: 0.6rem;
-            font-size: 1.2rem;
-        }
-
-        .expertise-item:hover h3::after {
-            width: 100%;
-            background: var(--orange); /* Yellow underline on hover */
-        }
-
-        .expertise-item p {
-            color: #000000;
-            line-height: 1.75;
-            font-size: 0.95rem;
-            margin-top: 0.25rem;
-            font-weight: 400;
-        }
-
-        /* Responsive Touch */
-        @media (max-width: 768px) {
-            .expertise-item {
-                padding: 1rem;
-            }
-
-            .expertise-item h3 {
-                font-size: 1rem;
-            }
-
-            .expertise-item p {
-                font-size: 0.9rem;
-            }
-        }
-
-
-        /* Animation Keyframes */
-        @keyframes fadeInUp {
-            to {
-                transform: translateY(0);
-                opacity: 1;
-            }
-        }
-
-        .contact-links {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-        
-        .cta {
-            text-align: center;
-            background: linear-gradient(45deg, #00ab6c, #9b59b6);
-            color: white;
-            padding: 3rem 2rem;
-            border-radius: 8px;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .cta::before {
-            content: "";
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: 
-                radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%),
-                repeating-linear-gradient(45deg, transparent, transparent 5px, rgba(255,255,255,0.05) 5px, rgba(255,255,255,0.05) 10px);
-            animation: rotate 20s linear infinite;
-        }
-        
-        @keyframes rotate {
-            100% { transform: rotate(360deg); }
-        }
-        
-        .cta-content {
-            position: relative;
-            z-index: 1;
-            text-align: center;
-        }
-        
-        .cta-content h2 {
-            color: white;
-            margin-bottom: 15px;
-            font-size: 28px;
-            font-weight: bold;
-        }
-        
-        @media (max-width: 768px) {
-            header h1 {
-                font-size: 2rem;
-            }
-            
-            .projects {
-                grid-template-columns: 1fr;
-            }
-            
-            .experience-header {
-                flex-direction: column;
-            }
-        }
-
-        /* Smooth Floating Animation */
-        @keyframes floatElement {
-        0% {
-            transform: translate(0, 0);
-        }
-        25% {
-            transform: translate(2px, -4px);
-        }
-        50% {
-            transform: translate(0, -6px);
-        }
-        75% {
-            transform: translate(-2px, -4px);
-        }
-        100% {
-            transform: translate(0, 0);
-        }
-        }
-
-        /* Optimize performance for elements with animation */
-        .project-card,
-        .skill,
-        .tag,
-        .expertise-item,
-        .education-item,
-        .contact-link {
-        will-change: transform;
-        }
-
-    </style>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head>
-<body>
-    <header>
-        <div class="profile-picture floating">
-            <img src="profile.jpg" alt="MD Reaz Uddin" id="profile-img">
-        </div>
-        
-        <h1>MD Reaz Uddin</h1>
-        <p>Deputy Manager – Performance Reporting (OSS) | Summit Communications Ltd.</p>
-        <div class="tagline">
-            <span class="tag">📡 OSS &amp; Performance Analytics</span>
-            <span class="tag">📊 Business Intelligence &amp; Data Analytics</span>
-            <span class="tag">💻 Automation, VBA &amp; SQL</span>
-            <span class="tag">🎯 Executive KPI Reporting</span>
-            <span class="tag">📈 Apache Superset & Power BI</span>
-            <span class="tag">🎯 Business Intelligence & KPI Governance</span>
-        </div>
-    </header>
-    
-    <div class="container">
-        <section id="about" class="about-section">
-            <h2><i class="fas fa-user-tie"></i> Professional Profile</h2>
-        
-            <p class="fade-in" style="margin-bottom: 24px;">
+            <p class="">
                 With <strong>7+ years of experience</strong> in performance reporting, business intelligence, and data analytics, I turn complex telecom and operational data into actionable insights. As <strong>Deputy Manager – Performance Reporting (OSS)</strong> at Summit Communications Ltd., I lead KPI dashboards, management reporting, network performance analytics, and reporting automation to support data-driven decisions.
             </p>
-        
-            <p class="fade-in delay-1" style="margin-bottom: 24px;">
+
+            <p class=" ">
                 Skilled in <strong>SQL</strong>, <strong>Advanced Excel and VBA</strong>, <strong>Apache Superset</strong>, <strong>Power BI</strong>, and <strong>Python/Pandas</strong>, I build automated dashboards and analytics solutions for KPI governance, SLA/MTTR monitoring, and operational performance. I collaborate with technical and business teams and prepare insights for senior management.
             </p>
-        
-            <p class="fade-in delay-2" style="margin-bottom: 24px;">
+
+            <p class=" ">
                 As an <strong>in-house Excel trainer and certified facilitator</strong>, I have trained <strong>300+ colleagues</strong>, including intermediate-to-advanced Excel training for Sales &amp; Marketing. I turn KPI analysis into clear management presentations.
             </p>
-        
-            <p class="fade-in delay-3" style="margin-bottom: 24px;">
+
+            <p class=" ">
                 My work spans OSS performance, QoS, SLA, MTTE/MTTR, utilization, traffic/congestion, ticketing intelligence and client reporting. I connect Phoenix, monitoring and database data to BI workflows that support cross-functional decisions.
             </p>
-        
-            <div class="experience-item fade-in delay-4">
+
+            </section>
+<section id="experience"><p class="eyebrow">Career journey</p><h2>From operational insight<br>to reporting leadership.</h2><div class="career-grid"><div class="career-stages"><div><span>July 2026 — Present</span><h3>Deputy Manager</h3><p>Performance Reporting (OSS)</p></div><div><span>2019 — June 2026</span><h3>Assistant Manager</h3><p>Summit Communications Ltd.</p></div></div><div class="experience-item  ">
                 <div class="experience-header">
                     <div>
                         <span class="experience-title"><strong>Deputy Manager – Performance Reporting (OSS)</strong></span>
@@ -1262,188 +30,23 @@
                     </div>
                     <span class="experience-duration"><strong>2019 - Present</strong></span>
                 </div>
-                <p style="margin-bottom: 20px;">
+                <p>
                     <strong>OSS / Performance Reporting</strong> | Career progression: Assistant Manager (2019–2026) → Deputy Manager (July 2026–Present)
                 </p>
-                
-                <ul class="fade-in delay-5" style="line-height: 1.8; margin-bottom: 30px;">
+
+                <ul class=" ">
                     <li><strong>Lead OSS</strong> performance reporting for network availability, QoS, traffic, bandwidth, client KPIs and operational scorecards.</li>
                     <li><strong>Analyze SLA,</strong> MTTR/MTTE, link/site faults, repetitive incidents, ticket resolution and regional/sub-centre performance.</li>
                     <li><strong>Build reporting</strong> automation using SQL, Apache Superset, Power BI, Advanced Excel and VBA integrated with ticketing and monitoring tools.</li>
                     <li><strong>Prepare executive</strong> KPI dashboards, management reports and presentations to guide operational and business decisions.</li>
                     <li><strong>Coordinate with</strong> NOC, engineering, operations and business teams on data quality, reporting consistency and KPI governance.</li>
                 </ul>
-                
-            </div>
-        </section>
-        
-        
-        
-        <section id="expertise">
-            <h2><i class="fas fa-star" aria-hidden="true"></i> Core Expertise &amp; Leadership</h2>
-        
-            <div class="expertise-item">
-                <h3><i class="fas fa-chalkboard-teacher"></i> Excel Expertise & Training Leadership</h3>
-                <p>Serve as the principal Excel trainer at the company, having personally trained over 300 employees across departments in advanced Excel techniques, VBA automation, and data handling best practices. Recognized for building a culture of data excellence and empowering teams to work smarter.</p>
-            </div>
-        
-            <div class="expertise-item">
-                <h3><i class="fas fa-chart-line"></i> Management Reporting</h3>
-                <p>Specialize in creating comprehensive KPI reports covering regional performance metrics to client service insights. Develop executive dashboards that facilitate data-driven decision making across the organization.</p>
-            </div>
-        
-            <div class="expertise-item">
-                <h3><i class="fas fa-shield-alt"></i> Performance & Data Integrity</h3>
-                <p>Oversee analysis of key metrics including bandwidth utilization and network efficiency. Apply validation and reconciliation controls to detect data discrepancies and strengthen reporting reliability.</p>
-            </div>
-        
-            <div class="expertise-item">
-                <h3><i class="fas fa-users"></i> Cross-Functional Collaboration</h3>
-                <p>Work closely with Network Monitoring, Planning, Central Operations, Marketing, Billing, and CRM teams to align reporting with strategic goals. Bridge technical and business units through clear data communication.</p>
-            </div>
-        
-            <div class="expertise-item">
-                <h3><i class="fas fa-robot"></i> Process Automation</h3>
-                <p>Develop reusable Excel VBA macros and automated reporting workflows to reduce manual effort and standardize recurring reports.</p>
-            </div>
-        
-            <div class="expertise-item">
-                <h3><i class="fas fa-database"></i> Data Integration & Visualization</h3>
-                <p>Integrate Phoenix ticketing, SQL and monitoring platforms including Zabbix, Telescope, UNMS, Huawei NCE, and Cacti/MRTG into Apache Superset, Power BI and Excel analytics.</p>
-            </div>
-        
-            <div class="expertise-item">
-                <h3><i class="fas fa-search-plus"></i> Root Cause Intelligence & SLA Tracking</h3>
-                <p>Develop custom-built frameworks to identify root causes of site outages using link correlation and time-based thresholds. Design reporting suites for SLA, MTTE, and MTTR metrics, improving visibility for both internal and external stakeholders.</p>
-            </div>
-        </section>
 
-        <section id="skills">
-            <h2><i class="fas fa-tools"></i> Technical Skills</h2>
-            <div class="skills">
-                <span class="skill"><i class="fas fa-file-excel"></i> Excel VBA</span>
-                <span class="skill"><i class="fas fa-chart-line"></i> Power BI</span>
-                <span class="skill"><i class="fas fa-chart-bar"></i> Apache Superset</span>
-                <span class="skill"><i class="fas fa-database"></i> SQL</span>
-                <span class="skill"><i class="fab fa-python"></i> Python / Pandas</span>
-                <span class="skill"><i class="fas fa-robot"></i> Power Automate</span>
-                <span class="skill"><i class="fas fa-chart-pie"></i> Tableau</span>
-                <span class="skill"><i class="fas fa-network-wired"></i> Network Analytics</span>
-                <span class="skill"><i class="fas fa-server"></i> Huawei / Juniper / ZTE / Tejas</span>
-                <span class="skill"><i class="fas fa-desktop"></i> UIPath (RPA)</span>
-                <span class="skill"><i class="fas fa-tools"></i> Infraon / Zabbix / MRTG / Cacti / UNMS</span>
-                <span class="skill"><i class="fas fa-code-branch"></i> Data Query Optimization</span>
-                <span class="skill"><i class="fas fa-sync-alt"></i> Automation Frameworks</span>
-                <span class="skill"><i class="fas fa-lightbulb"></i> Root Cause Analysis</span>
-                <span class="skill"><i class="fas fa-clock"></i> MTTE / MTTR / SLA Reporting</span>
-                <span class="skill"><i class="fas fa-user-cog"></i> Client Service Performance</span>
-                <span class="skill"><i class="fas fa-terminal"></i> Network Device Command Line</span>
-                <span class="skill"><i class="fas fa-people-carry"></i> Stakeholder Collaboration</span>
-                <span class="skill"><i class="fas fa-chart-bar"></i> KPI Governance &amp; Executive Reporting</span>
-                <span class="skill"><i class="fas fa-chart-line"></i> QoS / SLA / MTTE / MTTR Analytics</span>
-                <span class="skill"><i class="fas fa-sitemap"></i> Data Validation &amp; Reporting Governance</span>
-                <span class="skill"><i class="fas fa-chalkboard-teacher"></i> Corporate Training</span>
             </div>
-        </section>
-        
-        
-        <section id="business-focus">
-            <h2><i class="fas fa-briefcase"></i> Business &amp; Operational Analytics Focus</h2>
-            <div class="projects">
-                <div class="project-card"><h3>Business Intelligence &amp; KPI Governance</h3><p>Management dashboards, KPI definitions, scorecards and performance trend analysis for technical and business stakeholders.</p></div>
-                <div class="project-card"><h3>Telecom Service Assurance</h3><p>QoS, SLA, network availability, MTTE/MTTR, incident trends, repetitive faults and client-service performance.</p></div>
-                <div class="project-card"><h3>Traffic &amp; Capacity Analytics</h3><p>Bandwidth utilization, congestion, capped bandwidth verification and capacity insights.</p></div>
-                <div class="project-card"><h3>Reporting Transformation</h3><p>Integration of Phoenix and telecom monitoring data into SQL, Apache Superset, Power BI and Excel VBA reporting automation.</p></div>
-            </div>
-        </section>
-
-        <section id="projects">
-            <h2><i class="fas fa-project-diagram"></i> Selected Projects &amp; Reporting Solutions</h2>
-            <div class="projects">
-                <div class="project-card"><h3>Phoenix-Integrated OSS BI Reporting</h3><p>Automated operational reporting from Phoenix ticket data, covering link/site fault duration, reason, SLA and service performance. Source-system changes flow through to BI without manual report corrections.</p><p class="impact">Focus: Data governance and operational visibility</p></div>
-                <div class="project-card"><h3>Superset Executive Performance Dashboards</h3><p>Designed dashboards for RIO ticket analytics, MTTR KPIs, degraded links, QoS reporting and regional/service performance with interactive filters and drill-downs.</p><p class="impact">Focus: Executive KPI intelligence and service monitoring</p></div>
-                <div class="project-card"><h3>GIPLEX Inbound &amp; Outbound Call Analytics</h3><p>Built combined call reporting with reporting-week and agent filters, answered/unanswered calls, queue-time trends, productivity and wrap-up compliance metrics.</p><p class="impact">Focus: Agent performance and operational compliance</p></div>
-                <div class="project-card"><h3>Mobile Operator QoS &amp; Bandwidth Reporting</h3><p>Created recurring performance and capacity reports for Grameenphone, Robi and Banglalink, supporting SLA monitoring, traffic evaluation and client-specific insights.</p><p class="impact">Focus: Client service assurance and capacity intelligence</p></div>
-                <div class="project-card"><h3>Executive &amp; CRO Reporting Workflows</h3><p>Prepared SQL and automated reporting workflows covering priority faults, site/link outages, sub-centre KPIs and management-level operational summaries.</p><p class="impact">Focus: Repeatable leadership reporting</p></div>
-                <div class="project-card">
-                    <h3>Automated Executive Dashboard</h3>
-                    <p>Developed BI dashboards bringing together operational KPI data for performance monitoring and management review.</p>
-                    <p class="impact">Focus: Clear leadership visibility into network and service KPIs.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Network Health Monitoring System</h3>
-                    <p>Analyzed network monitoring and event data to identify service degradation, utilization anomalies and recurring faults for operations reporting.</p>
-                    <p class="impact">Focus: Incident visibility and performance monitoring.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Excel Automation Framework</h3>
-                    <p>Developed reusable Excel VBA reporting macros and templates to standardize recurring operational reports and reduce manual steps.</p>
-                    <p class="impact">Focus: Reporting consistency and automation.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Excel Charting for Data Insights</h3>
-                    <p>Designed a dynamic VBA tool to automatically generate charts and graphs for weekly and daily performance tracking, including threshold indicators.</p>
-                    <p class="impact">Impact: Enabled rapid data visualization and improved decision-making across business units.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Excel Training for Developers</h3>
-                    <p>Designed and delivered in-house Excel and VBA training sessions to upskill development teams and analysts.</p>
-                    <p class="impact">Impact: Enabled over 30 developers to automate reports and improve data handling efficiency.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Automated PowerPoint Reporting</h3>
-                    <p>Created an Excel VBA solution that dynamically generates PowerPoint slides with updated charts and tables for weekly client reports.</p>
-                    <p class="impact">Impact: Cut report generation time from hours to minutes and eliminated human error.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Telegram Bot for File Delivery</h3>
-                    <p>Built a Telegram bot integrated with Excel VBA to automatically send reports and alerts to stakeholders via chat.</p>
-                    <p class="impact">Impact: Improved stakeholder engagement and reduced communication delays.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Link Fault Root Cause Analysis Tool</h3>
-                    <p>Developed a system in Excel VBA to cross-reference site outages with link-level faults to identify true root causes based on threshold timings.</p>
-                    <p class="impact">Impact: Improved root cause accuracy and reduced false-positive alerts.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Data Merge Engine for Reporting</h3>
-                    <p>Created a VBA-based tool to merge `.xlsx`, `.xls`, and `.csv` files while preserving all rows, including filtered and hidden content.</p>
-                    <p class="impact">Impact: Simplified data consolidation across departments, saving analysts hours of manual work weekly.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Service Performance & SLA Reporting Suite</h3>
-                    <p>Designed a comprehensive reporting package to track MTTR, MTTE, and SLA metrics for backbone and client services using Excel VBA.</p>
-                    <p class="impact">Impact: Enabled proactive service-level monitoring and improved customer satisfaction.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Client-Specific Bandwidth Analysis Reports</h3>
-                    <p>Created Excel-based tools to analyze client utilization from multiple NMS platforms like Zabbix, MRTG, Infraon, and UNMS.</p>
-                    <p class="impact">Impact: Helped regional teams and marketing identify upgrade needs and drive revenue growth.</p>
-                </div>
-        
-                <div class="project-card">
-                    <h3>Automated Site Event Checker</h3>
-                    <p>Developed logic to evaluate site-down events by checking link status over a 60-second interval, using synchronized time comparisons in Excel VBA.</p>
-                    <p class="impact">Impact: Delivered accurate incident timelines and improved response prioritization.</p>
-                </div>
-            </div>
-        </section>
-        
-        
-
-        <section id="career-impact">
-            <h2><i class="fas fa-trophy"></i> Career Highlights &amp; Success Stories</h2>
-            <p style="margin-bottom: 20px;">I build practical reporting solutions that connect network operations, service assurance and business intelligence. My work focuses on accurate source data, repeatable automation, actionable KPIs and clear communication to decision-makers.</p>
+        </div></section>
+<section id="career-impact">
+            <p class="eyebrow">Milestones & impact</p><h2>Progress built through ownership.</h2>
+            <p>I build practical reporting solutions that connect network operations, service assurance and business intelligence. My work focuses on accurate source data, repeatable automation, actionable KPIs and clear communication to decision-makers.</p>
             <div class="projects">
                 <div class="project-card"><h3>Career Progression &amp; Ownership</h3><p>Progressed from Assistant Manager to Deputy Manager – Performance Reporting (OSS) at Summit Communications Ltd. in July 2026, with ownership of recurring management and client-facing reporting responsibilities.</p><p class="impact">Milestone: Deputy Manager promotion — 2026</p></div>
                 <div class="project-card"><h3>300+ Colleagues Trained</h3><p>Helped build Excel and reporting capability across teams as an internal trainer and certified facilitator. Delivered a dedicated two-day Intermediate-to-Advanced MS Excel program for Sales &amp; Marketing in January 2026.</p><p class="impact">Milestone: 300+ employees trained</p></div>
@@ -1453,9 +56,136 @@
                 <div class="project-card"><h3>Cross-Operator Performance Intelligence</h3><p>Developed and maintained QoS, bandwidth and service-performance analytics for GP, Robi and Banglalink, with recurring reporting across service availability, traffic, utilization and customer-facing KPIs.</p><p class="impact">Value: Consistent operator reporting and service visibility</p></div>
             </div>
         </section>
+<section id="projects">
+            <p class="eyebrow">Project portfolio</p><h2>Reporting systems. Real operational value.</h2>
+            <div class="filter-bar" role="group" aria-label="Filter projects"><button type="button" aria-pressed="true" data-filter="all">All projects</button><button type="button" aria-pressed="false" data-filter="bi">BI & dashboards</button><button type="button" aria-pressed="false" data-filter="automation">Automation</button><button type="button" aria-pressed="false" data-filter="network">Network & service</button></div><p id="project-count" class="sr-only" aria-live="polite"></p><div class="projects">
+                <article class="project-card" data-category="bi"><span class="project-type">Business intelligence</span><h3>Phoenix-Integrated OSS BI Reporting</h3><p>Automated operational reporting from Phoenix ticket data, covering link/site fault duration, reason, SLA and service performance. Source-system changes flow through to BI without manual report corrections.</p><p class="impact">Focus: Data governance and operational visibility</p></article>
+                <article class="project-card" data-category="bi"><span class="project-type">Business intelligence</span><h3>Superset Executive Performance Dashboards</h3><p>Designed dashboards for RIO ticket analytics, MTTR KPIs, degraded links, QoS reporting and regional/service performance with interactive filters and drill-downs.</p><p class="impact">Focus: Executive KPI intelligence and service monitoring</p></article>
+                <article class="project-card" data-category="bi"><span class="project-type">Business intelligence</span><h3>GIPLEX Inbound &amp; Outbound Call Analytics</h3><p>Built combined call reporting with reporting-week and agent filters, answered/unanswered calls, queue-time trends, productivity and wrap-up compliance metrics.</p><p class="impact">Focus: Agent performance and operational compliance</p></article>
+                <article class="project-card" data-category="network"><span class="project-type">Service intelligence</span><h3>Mobile Operator QoS &amp; Bandwidth Reporting</h3><p>Created recurring performance and capacity reports for Grameenphone, Robi and Banglalink, supporting SLA monitoring, traffic evaluation and client-specific insights.</p><p class="impact">Focus: Client service assurance and capacity intelligence</p></article>
+                <article class="project-card" data-category="bi"><span class="project-type">Business intelligence</span><h3>Executive &amp; CRO Reporting Workflows</h3><p>Prepared SQL and automated reporting workflows covering priority faults, site/link outages, sub-centre KPIs and management-level operational summaries.</p><p class="impact">Focus: Repeatable leadership reporting</p></article>
+                <article class="project-card" data-category="automation"><span class="project-type">Reporting automation</span>
+                    <h3>Automated Executive Dashboard</h3>
+                    <p>Developed BI dashboards bringing together operational KPI data for performance monitoring and management review.</p>
+                    <p class="impact">Focus: Clear leadership visibility into network and service KPIs.</p>
+                </article>
 
-        <section id="reporting-portfolio">
-            <h2><i class="fas fa-chart-pie"></i> Reporting Portfolio &amp; Operational Coverage</h2>
+                <article class="project-card" data-category="network"><span class="project-type">Service intelligence</span>
+                    <h3>Network Health Monitoring System</h3>
+                    <p>Analyzed network monitoring and event data to identify service degradation, utilization anomalies and recurring faults for operations reporting.</p>
+                    <p class="impact">Focus: Incident visibility and performance monitoring.</p>
+                </article>
+
+                <article class="project-card" data-category="automation"><span class="project-type">Reporting automation</span>
+                    <h3>Excel Automation Framework</h3>
+                    <p>Developed reusable Excel VBA reporting macros and templates to standardize recurring operational reports and reduce manual steps.</p>
+                    <p class="impact">Focus: Reporting consistency and automation.</p>
+                </article>
+
+                <article class="project-card" data-category="bi"><span class="project-type">Business intelligence</span>
+                    <h3>Excel Charting for Data Insights</h3>
+                    <p>Designed a dynamic VBA tool to automatically generate charts and graphs for weekly and daily performance tracking, including threshold indicators.</p>
+                    <p class="impact">Impact: Enabled rapid data visualization and improved decision-making across business units.</p>
+                </article>
+
+                <article class="project-card" data-category="bi"><span class="project-type">Business intelligence</span>
+                    <h3>Excel Training for Developers</h3>
+                    <p>Designed and delivered in-house Excel and VBA training sessions to upskill development teams and analysts.</p>
+                    <p class="impact">Impact: Enabled over 30 developers to automate reports and improve data handling efficiency.</p>
+                </article>
+
+                <article class="project-card" data-category="automation"><span class="project-type">Reporting automation</span>
+                    <h3>Automated PowerPoint Reporting</h3>
+                    <p>Created an Excel VBA solution that dynamically generates PowerPoint slides with updated charts and tables for weekly client reports.</p>
+                    <p class="impact">Impact: Cut report generation time from hours to minutes and eliminated human error.</p>
+                </article>
+
+                <article class="project-card" data-category="automation"><span class="project-type">Reporting automation</span>
+                    <h3>Telegram Bot for File Delivery</h3>
+                    <p>Built a Telegram bot integrated with Excel VBA to automatically send reports and alerts to stakeholders via chat.</p>
+                    <p class="impact">Impact: Improved stakeholder engagement and reduced communication delays.</p>
+                </article>
+
+                <article class="project-card" data-category="network"><span class="project-type">Service intelligence</span>
+                    <h3>Link Fault Root Cause Analysis Tool</h3>
+                    <p>Developed a system in Excel VBA to cross-reference site outages with link-level faults to identify true root causes based on threshold timings.</p>
+                    <p class="impact">Impact: Improved root cause accuracy and reduced false-positive alerts.</p>
+                </article>
+
+                <article class="project-card" data-category="automation"><span class="project-type">Reporting automation</span>
+                    <h3>Data Merge Engine for Reporting</h3>
+                    <p>Created a VBA-based tool to merge `.xlsx`, `.xls`, and `.csv` files while preserving all rows, including filtered and hidden content.</p>
+                    <p class="impact">Impact: Simplified data consolidation across departments, saving analysts hours of manual work weekly.</p>
+                </article>
+
+                <article class="project-card" data-category="network"><span class="project-type">Service intelligence</span>
+                    <h3>Service Performance & SLA Reporting Suite</h3>
+                    <p>Designed a comprehensive reporting package to track MTTR, MTTE, and SLA metrics for backbone and client services using Excel VBA.</p>
+                    <p class="impact">Impact: Enabled proactive service-level monitoring and improved customer satisfaction.</p>
+                </article>
+
+                <article class="project-card" data-category="network"><span class="project-type">Service intelligence</span>
+                    <h3>Client-Specific Bandwidth Analysis Reports</h3>
+                    <p>Created Excel-based tools to analyze client utilization from multiple NMS platforms like Zabbix, MRTG, Infraon, and UNMS.</p>
+                    <p class="impact">Impact: Helped regional teams and marketing identify upgrade needs and drive revenue growth.</p>
+                </article>
+
+                <article class="project-card" data-category="automation"><span class="project-type">Reporting automation</span>
+                    <h3>Automated Site Event Checker</h3>
+                    <p>Developed logic to evaluate site-down events by checking link status over a 60-second interval, using synchronized time comparisons in Excel VBA.</p>
+                    <p class="impact">Impact: Delivered accurate incident timelines and improved response prioritization.</p>
+                </article>
+            </div>
+        </section>
+<section id="expertise">
+            <p class="eyebrow">Leadership & expertise</p><h2>Connecting people, systems and decisions.</h2>
+
+            <div class="expertise-item">
+                <h3> Excel Expertise & Training Leadership</h3>
+                <p>Serve as the principal Excel trainer at the company, having personally trained over 300 employees across departments in advanced Excel techniques, VBA automation, and data handling best practices. Recognized for building a culture of data excellence and empowering teams to work smarter.</p>
+            </div>
+
+            <div class="expertise-item">
+                <h3> Management Reporting</h3>
+                <p>Specialize in creating comprehensive KPI reports covering regional performance metrics to client service insights. Develop executive dashboards that facilitate data-driven decision making across the organization.</p>
+            </div>
+
+            <div class="expertise-item">
+                <h3> Performance & Data Integrity</h3>
+                <p>Oversee analysis of key metrics including bandwidth utilization and network efficiency. Apply validation and reconciliation controls to detect data discrepancies and strengthen reporting reliability.</p>
+            </div>
+
+            <div class="expertise-item">
+                <h3> Cross-Functional Collaboration</h3>
+                <p>Work closely with Network Monitoring, Planning, Central Operations, Marketing, Billing, and CRM teams to align reporting with strategic goals. Bridge technical and business units through clear data communication.</p>
+            </div>
+
+            <div class="expertise-item">
+                <h3> Process Automation</h3>
+                <p>Develop reusable Excel VBA macros and automated reporting workflows to reduce manual effort and standardize recurring reports.</p>
+            </div>
+
+            <div class="expertise-item">
+                <h3> Data Integration & Visualization</h3>
+                <p>Integrate Phoenix ticketing, SQL and monitoring platforms including Zabbix, Telescope, UNMS, Huawei NCE, and Cacti/MRTG into Apache Superset, Power BI and Excel analytics.</p>
+            </div>
+
+            <div class="expertise-item">
+                <h3> Root Cause Intelligence & SLA Tracking</h3>
+                <p>Develop custom-built frameworks to identify root causes of site outages using link correlation and time-based thresholds. Design reporting suites for SLA, MTTE, and MTTR metrics, improving visibility for both internal and external stakeholders.</p>
+            </div>
+        </section>
+<section id="business-focus">
+            <p class="eyebrow">Business focus</p><h2>Analytics with operational purpose.</h2>
+            <div class="projects">
+                <div class="project-card"><h3>Business Intelligence &amp; KPI Governance</h3><p>Management dashboards, KPI definitions, scorecards and performance trend analysis for technical and business stakeholders.</p></div>
+                <div class="project-card"><h3>Telecom Service Assurance</h3><p>QoS, SLA, network availability, MTTE/MTTR, incident trends, repetitive faults and client-service performance.</p></div>
+                <div class="project-card"><h3>Traffic &amp; Capacity Analytics</h3><p>Bandwidth utilization, congestion, capped bandwidth verification and capacity insights.</p></div>
+                <div class="project-card"><h3>Reporting Transformation</h3><p>Integration of Phoenix and telecom monitoring data into SQL, Apache Superset, Power BI and Excel VBA reporting automation.</p></div>
+            </div>
+        </section>
+<section id="reporting-portfolio">
+            <p class="eyebrow">Reporting coverage</p><h2>A complete view of performance.</h2>
             <div class="projects">
                 <div class="project-card"><h3>Executive, CTO/CRO &amp; Management Reporting</h3><p>Executive decks, KPI scorecards, recurring operational reporting, network status summaries, BCC reporting and management insights for senior leadership and cross-functional stakeholders.</p></div>
                 <div class="project-card"><h3>QoS, Service Availability &amp; SLA</h3><p>Daily and weekly GP, Robi and Banglalink QoS reports; customer service performance, link availability, service degradation, RSL analytics, downtime patterns, SLA compliance and fault severity monitoring.</p></div>
@@ -1465,9 +195,8 @@
                 <div class="project-card"><h3>Data Quality &amp; Automated Delivery</h3><p>SQL data extraction and validation, Phoenix/NMS reconciliation, recurring CSV workflows, Excel VBA macros, automated report generation and stakeholder delivery.</p></div>
             </div>
         </section>
-
-        <section id="tools-platforms">
-            <h2><i class="fas fa-layer-group"></i> Technology &amp; Analytics Platforms</h2>
+<section id="tools-platforms">
+            <p class="eyebrow">Platforms & integration</p><h2>From source systems to shared insight.</h2>
             <div class="projects">
                 <div class="project-card"><h3>Analytics, BI &amp; Visualization</h3><p>Apache Superset, Power BI, Tableau, Advanced Excel, Power Query, DAX, KPI dashboards and presentation-ready management reporting.</p></div>
                 <div class="project-card"><h3>Programming &amp; Data</h3><p>SQL, Excel VBA, Python/Pandas, basic R for statistical analysis, reporting datasets, transformations, reconciliation and query-based operational analytics.</p></div>
@@ -1475,9 +204,35 @@
                 <div class="project-card"><h3>Automation &amp; Delivery</h3><p>Excel macros, UIPath, scheduled reporting, data consolidation, email distribution, SQL-based exports and repeatable reporting workflows.</p></div>
             </div>
         </section>
-
-        <section id="professional-development">
-            <h2><i class="fas fa-award"></i> Certifications, Education &amp; Knowledge Sharing</h2>
+<section id="skills">
+            <p class="eyebrow">Technical toolkit</p><h2>Built on practical expertise.</h2>
+            <div class="skills">
+                <span class="skill"> Excel VBA</span>
+                <span class="skill"> Power BI</span>
+                <span class="skill"> Apache Superset</span>
+                <span class="skill"> SQL</span>
+                <span class="skill"> Python / Pandas</span>
+                <span class="skill"> Power Automate</span>
+                <span class="skill"> Tableau</span>
+                <span class="skill"> Network Analytics</span>
+                <span class="skill"> Huawei / Juniper / ZTE / Tejas</span>
+                <span class="skill"> UIPath (RPA)</span>
+                <span class="skill"> Infraon / Zabbix / MRTG / Cacti / UNMS</span>
+                <span class="skill"> Data Query Optimization</span>
+                <span class="skill"> Automation Frameworks</span>
+                <span class="skill"> Root Cause Analysis</span>
+                <span class="skill"> MTTE / MTTR / SLA Reporting</span>
+                <span class="skill"> Client Service Performance</span>
+                <span class="skill"> Network Device Command Line</span>
+                <span class="skill"> Stakeholder Collaboration</span>
+                <span class="skill"> KPI Governance &amp; Executive Reporting</span>
+                <span class="skill"> QoS / SLA / MTTE / MTTR Analytics</span>
+                <span class="skill"> Data Validation &amp; Reporting Governance</span>
+                <span class="skill"> Corporate Training</span>
+            </div>
+        </section>
+<section id="professional-development">
+            <p class="eyebrow">Credentials & learning</p><h2>A commitment to continuous growth.</h2>
             <div class="projects">
                 <div class="project-card"><h3>Business Analytics</h3><p>BCET UK — Business Analytics (80/100).</p></div>
                 <div class="project-card"><h3>Excel &amp; Power BI</h3><p>UniAthena Excel and Power BI certifications (CIQ).</p></div>
@@ -1486,61 +241,14 @@
                 <div class="project-card"><h3>Master's Research</h3><p>MSc in Applied Statistics &amp; Data Science (Jahangirnagar University, completed December 2025). Research: traffic forecasting and pattern discovery in high-density telecom networks, connecting statistical methods with operational telecom data.</p></div>
             </div>
         </section>
+<section id="education">
+            <p class="eyebrow">Academic foundation</p><h2>Engineering meets data science.</h2>
 
-        <section id="articles">
-            <h2><i class="fas fa-newspaper"></i> Featured Articles</h2>
-            <div class="projects">
-                <a href="https://medium.com/@reazsummit/my-journey-with-tableau-visualizing-sales-data-159b9a09d273" target="_blank" class="project-card article-card">
-                    <h3>My Journey with Tableau</h3>
-                    <p>Visualizing sales data and deriving business insights through Tableau dashboards.</p>
-                    <span class="article-link">Read Article</span>
-                </a>
-                
-                <a href="https://medium.com/@reazsummit/power-bi-project-summary-analyzing-sales-and-shipping-data-38ae71c88763" target="_blank" class="project-card article-card">
-                    <h3>Power BI Sales Analysis</h3>
-                    <p>End-to-end project analyzing sales and shipping data patterns.</p>
-                    <span class="article-link">Read Article</span>
-                </a>
-                
-                <a href="https://medium.com/@reazsummit/automating-file-renaming-with-vba-a-personal-journey-24b760ba2f96" target="_blank" class="project-card article-card">
-                    <h3>VBA File Renaming</h3>
-                    <p>Automating tedious file organization tasks with VBA macros.</p>
-                    <span class="article-link">Read Article</span>
-                </a>
-        
-                <a href="https://medium.com/@reazsummit/automating-remote-file-retrieval-with-python-a-step-by-step-guide-45cf62b32c57" target="_blank" class="project-card article-card">
-                    <h3>Python Remote File Retrieval</h3>
-                    <p>Step-by-step guide to automating file downloads.</p>
-                    <span class="article-link">Read Article</span>
-                </a>
-        
-                <a href="https://medium.com/@reazsummit/how-i-automated-my-weekly-reporting-process-using-vba-a-journey-from-manual-to-automated-b4bb52368069" target="_blank" class="project-card article-card">
-                    <h3>VBA SLA Reports</h3>
-                    <p>How I automated weekly reporting for 90% time savings.</p>
-                    <span class="article-link">Read Article</span>
-                </a>
-        
-                <a href="https://medium.com/@reazsummit/excel-hack-merge-files-in-seconds-with-vba-no-more-copy-paste-ccec36148d78" target="_blank" class="project-card article-card">
-                    <h3>Excel File Merging</h3>
-                    <p>VBA script to combine files instantly.</p>
-                    <span class="article-link">Read Article</span>
-                </a>
-            </div>
-            <div style="text-align: center; margin-top: 20px;">
-                <a href="https://medium.com/@reazsummit" target="_blank" class="cta-btn medium-btn">
-                    <i class="fab fa-medium"></i> View All Articles on Medium
-                </a>
-            </div>
-        </section>
-        
-        <section id="education">
-            <h2><i class="fas fa-graduation-cap"></i> Education</h2>
-            
             <div class="education-timeline">
                 <!-- School -->
                 <div class="education-item">
                     <div class="education-icon">
-                        <i class="fas fa-school"></i>
+
                     </div>
                     <div class="education-content">
                         <h3>Feni Govt. Pilot High School (FGPHS)</h3>
@@ -1549,11 +257,11 @@
                         <p class="education-description">Secondary School Certificate (SSC)</p>
                     </div>
                 </div>
-                
+
                 <!-- College -->
                 <div class="education-item">
                     <div class="education-icon">
-                        <i class="fas fa-university"></i>
+
                     </div>
                     <div class="education-content">
                         <h3>Feni Govt. College (FGC)</h3>
@@ -1562,11 +270,11 @@
                         <p class="education-description">Higher Secondary Certificate (HSC)</p>
                     </div>
                 </div>
-                
+
                 <!-- University -->
                 <div class="education-item">
                     <div class="education-icon">
-                        <i class="fas fa-graduation-cap"></i>
+
                     </div>
                     <div class="education-content">
                         <h3>American International University - Bangladesh (AIUB)</h3>
@@ -1575,11 +283,11 @@
                         <p class="education-description">Bachelor of Science (BSc)</p>
                     </div>
                 </div>
-                
+
                 <!-- Masters -->
                 <div class="education-item">
                     <div class="education-icon">
-                        <i class="fas fa-user-graduate"></i>
+
                     </div>
                     <div class="education-content">
                         <h3>Jahangirnagar University (JU)</h3>
@@ -1590,87 +298,68 @@
                 </div>
             </div>
         </section>
-  
-        <section id="contact">
-            <h2><i class="fas fa-envelope" aria-hidden="true"></i> Contact</h2>
-            <div class="contact-links">
+<section id="articles">
+            <p class="eyebrow">Ideas & knowledge sharing</p><h2>Lessons from the work.</h2>
+            <div class="projects">
+                <a href="https://medium.com/@reazsummit/my-journey-with-tableau-visualizing-sales-data-159b9a09d273" target="_blank" rel="noopener noreferrer" class="project-card article-card">
+                    <h3>My Journey with Tableau</h3>
+                    <p>Visualizing sales data and deriving business insights through Tableau dashboards.</p>
+                    <span class="article-link">Read Article</span>
+                </a>
+
+                <a href="https://medium.com/@reazsummit/power-bi-project-summary-analyzing-sales-and-shipping-data-38ae71c88763" target="_blank" rel="noopener noreferrer" class="project-card article-card">
+                    <h3>Power BI Sales Analysis</h3>
+                    <p>End-to-end project analyzing sales and shipping data patterns.</p>
+                    <span class="article-link">Read Article</span>
+                </a>
+
+                <a href="https://medium.com/@reazsummit/automating-file-renaming-with-vba-a-personal-journey-24b760ba2f96" target="_blank" rel="noopener noreferrer" class="project-card article-card">
+                    <h3>VBA File Renaming</h3>
+                    <p>Automating tedious file organization tasks with VBA macros.</p>
+                    <span class="article-link">Read Article</span>
+                </a>
+
+                <a href="https://medium.com/@reazsummit/automating-remote-file-retrieval-with-python-a-step-by-step-guide-45cf62b32c57" target="_blank" rel="noopener noreferrer" class="project-card article-card">
+                    <h3>Python Remote File Retrieval</h3>
+                    <p>Step-by-step guide to automating file downloads.</p>
+                    <span class="article-link">Read Article</span>
+                </a>
+
+                <a href="https://medium.com/@reazsummit/how-i-automated-my-weekly-reporting-process-using-vba-a-journey-from-manual-to-automated-b4bb52368069" target="_blank" rel="noopener noreferrer" class="project-card article-card">
+                    <h3>VBA SLA Reports</h3>
+                    <p>How I automated weekly reporting for 90% time savings.</p>
+                    <span class="article-link">Read Article</span>
+                </a>
+
+                <a href="https://medium.com/@reazsummit/excel-hack-merge-files-in-seconds-with-vba-no-more-copy-paste-ccec36148d78" target="_blank" rel="noopener noreferrer" class="project-card article-card">
+                    <h3>Excel File Merging</h3>
+                    <p>VBA script to combine files instantly.</p>
+                    <span class="article-link">Read Article</span>
+                </a>
+            </div>
+            <div>
+                <a href="https://medium.com/@reazsummit" target="_blank" rel="noopener noreferrer" class="cta-btn medium-btn">
+                     View All Articles on Medium
+                </a>
+            </div>
+        </section>
+<section id="contact">
+            <p class="eyebrow">Start a conversation</p><h2>Let’s turn data into direction.</h2>
+            <p class="contact-intro">Open to connecting on business intelligence, performance analytics, management reporting and analytics leadership.</p><div class="contact-links">
                 <a href="mailto:reazsummit@gmail.com" class="contact-link">
-                    <i class="fas fa-envelope"></i> reazsummit@gmail.com
+                     reazsummit@gmail.com
                 </a>
                 <a href="tel:+8801832639650" class="contact-link">
-                    <i class="fas fa-phone"></i> +880 1832 639650
+                     +880 1832 639650
                 </a>
-                <a href="https://www.linkedin.com/in/iammdreazuddin/" target="_blank" class="contact-link">
-                    <i class="fab fa-linkedin"></i> linkedin.com/in/iammdreazuddin
+                <a href="https://www.linkedin.com/in/iammdreazuddin/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                     linkedin.com/in/iammdreazuddin
                 </a>
-                <a href="https://medium.com/@reazsummit" target="_blank" class="contact-link">
-                    <i class="fab fa-medium"></i> medium.com/@reazsummit
+                <a href="https://medium.com/@reazsummit" target="_blank" rel="noopener noreferrer" class="contact-link">
+                     medium.com/@reazsummit
                 </a>
-                <a href="https://t.me/MD_Reaz_Uddin" target="_blank" class="contact-link">
-                    <i class="fab fa-telegram"></i> @MD_Reaz_Uddin
+                <a href="https://t.me/MD_Reaz_Uddin" target="_blank" rel="noopener noreferrer" class="contact-link">
+                     @MD_Reaz_Uddin
                 </a>
             </div>
-        </section>
-        
-        <section class="cta">
-            <div class="cta-content">
-                <h2>Ready to Transform Your Data Strategy?</h2>
-                <p>Open to connecting on business intelligence, performance analytics, management reporting and analytics leadership.</p>
-                <a href="mailto:reazsummit@gmail.com" class="cta-btn">Get in Touch</a>
-            </div>
-        </section>
-    </div>
-    
-    <footer>
-        <p>&copy; 2026 MD Reaz Uddin. All rights reserved.</p>
-        <p style="margin-top: 0.5rem; font-size: 0.9rem;">
-            Built with <i class="fas fa-heart" style="color: var(--accent);"></i> for data-driven excellence
-        </p>
-    </footer>
-
-    <script>
-        // Add scroll animations
-        document.addEventListener('DOMContentLoaded', function() {
-            // Animate elements when they come into view
-            const animateOnScroll = function() {
-                const elements = document.querySelectorAll('section, .project-card, .education-item, .expertise-item');
-                
-                elements.forEach(element => {
-                    const elementPosition = element.getBoundingClientRect().top;
-                    const windowHeight = window.innerHeight;
-                    
-                    if (elementPosition < windowHeight - 100) {
-                        element.style.opacity = '1';
-                        element.style.transform = 'translateY(0)';
-                    }
-                });
-            };
-            
-            // Run once on load
-            animateOnScroll();
-            
-            // Run on scroll
-            window.addEventListener('scroll', animateOnScroll);
-            
-            // Add floating animation to random elements more smoothly
-            const floatingElements = document.querySelectorAll('.project-card, .skill, .tag, .expertise-item, .education-item, .contact-link');
-
-            floatingElements.forEach(el => {
-                const delay = Math.random() * 4; // smoother, shorter delay
-                const duration = 6 + Math.random() * 4; // 6s to 10s duration
-                el.style.animation = `floatElement ${duration}s ease-in-out ${delay}s infinite`;
-            });
-    
-            // ✅ Dynamic border colors for project cards
-            const colors = ['#6366F1', '#14B8A6', '#F43F5E', '#8B5CF6', '#10B981', '#F59E0B'];
-            const cards = document.querySelectorAll('.project-card');
-    
-            cards.forEach((card, index) => {
-                const color = colors[index % colors.length];
-                card.style.borderLeft = `4px solid ${color}`;
-            });
-        });
-    </script>
-    
-</body>
-</html>
+        </section></div></main><footer><a class="brand" href="#home">REAZ UDDIN</a><p>© 2026 MD Reaz Uddin. All rights reserved.</p><a href="#home">Back to top</a></footer></body></html>
