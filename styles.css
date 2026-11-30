@@ -58,3 +58,8 @@ nav a[aria-current="location"] {
     transform: translateY(-3px);
   }
 }
+
+/* The page scroll padding already accounts for the sticky header. */
+.content-wrap > section[id] {
+  scroll-margin-top: 0;
+}
