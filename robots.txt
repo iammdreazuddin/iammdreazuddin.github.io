@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iammdreazuddin.github.io/sitemap.xml
