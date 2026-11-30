@@ -35,7 +35,8 @@ function highlightFromScroll() {
   sections.forEach((section, index) => {
     if (section.getBoundingClientRect().top <= readingLine) active = navigation[index];
   });
-  highlight(active);
+  const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  highlight(atBottom ? navigation[navigation.length - 1] : active);
 }
 
 window.addEventListener('scroll', () => {
