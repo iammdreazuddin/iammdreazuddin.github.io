@@ -68,8 +68,7 @@ main .wrap > section { padding-block: clamp(2.5rem, 5vw, 4.4rem); border-bottom:
 .case dd { margin: 0 0 .35rem; color: var(--muted); }
 .case dt { font-weight: 750; }
 .case .result { color: var(--teal); font-weight: 750; }
-.case img { background: #173649; border-radius: .4rem; }
-figcaption, .note { font-size: .87rem; color: var(--muted); margin-top: .5rem; }
+.note { font-size: .87rem; color: var(--muted); margin-top: .5rem; }
 #more-work { margin-top: 2.5rem; }
 .filters, .chips { display: flex; gap: .45rem; flex-wrap: wrap; padding: 0; list-style: none; }
 .filters button, .chips li { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 2rem; padding: .35rem .7rem; font: inherit; font-size: .9rem; }
@@ -111,4 +110,25 @@ details { margin-top: 1rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .case { transition: box-shadow .18s ease, border-color .18s ease; }
+}
+
+/* Site identity and navigation */
+.nav-wrap { gap: .2rem .8rem; padding-block: .55rem; }
+.brand { display: inline-flex; align-items: center; gap: .7rem; line-height: 1.2; }
+.brand small { display: block; margin-top: .23rem; color: var(--muted); font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.brand-mark { display: inline-grid; grid-auto-flow: column; align-content: center; justify-content: center; width: 2.65rem; height: 2.65rem; border-radius: .6rem; background: var(--navy); color: #f5fbfc; font-size: 1.45rem; letter-spacing: -.08em; box-shadow: inset 0 0 0 1px #45646d; }
+.brand-mark span { color: var(--mint); }
+nav { gap: .15rem; }
+nav a { padding-inline: .7rem; }
+nav a[aria-current="location"] { box-shadow: inset 0 -2px 0 var(--teal); }
+
+/* Text-based diagrams: the steps describe the work without implying measured values. */
+.case-flow { padding: 1.15rem; background: var(--navy); color: #f5fbfc; border: 1px solid #45646d; border-radius: .68rem; }
+.case-flow > p { color: var(--mint); font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+.case-flow ul { display: grid; gap: .45rem; padding: 0; margin-top: .75rem; list-style: none; }
+.case-flow li { display: flex; align-items: center; gap: .65rem; padding: .4rem .65rem; border: 1px solid #45646d; border-radius: .35rem; background: #173649; font-size: .92rem; }
+.case-flow li::before { content: ""; width: .46rem; height: .46rem; border-radius: 50%; background: var(--mint); flex: 0 0 auto; }
+@media (max-width: 43.99rem) {
+  .nav-wrap nav { width: 100%; }
+  nav a { padding-inline: .45rem; }
 }
