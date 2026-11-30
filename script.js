@@ -29,16 +29,52 @@ filters.forEach(button => button.addEventListener('click', () => {
   projects.forEach(project => project.hidden = button.dataset.filter !== 'all' && project.dataset.category !== button.dataset.filter);
   document.querySelector('#project-count').textContent = `${projects.filter(project => !project.hidden).length} projects shown`;
 }));
-if ('IntersectionObserver' in window) {
-  const links = [...nav.querySelectorAll('a')];
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      links.forEach(link => {
-        if (link.hash === `#${entry.target.id}`) link.setAttribute('aria-current', 'location');
-        else link.removeAttribute('aria-current');
-      });
-    });
-  }, { rootMargin: '-15% 0px -55% 0px' });
-  links.forEach(link => { const section = document.querySelector(link.hash); if (section) observer.observe(section); });
+
+const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
+const pageSections = [...document.querySelectorAll('.content-wrap > section[id]')];
+let currentSection;
+
+function highlightSection(section) {
+  if (section === currentSection) return;
+  currentSection?.classList.remove('is-current');
+  currentSection = section;
+  currentSection?.classList.add('is-current');
+  navLinks.forEach(link => {
+    if (section && link.hash === '#' + section.id) {
+      link.setAttribute('aria-current', 'location');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  });
 }
+
+function highlightFromScroll() {
+  const readingLine = document.querySelector('.site-header').getBoundingClientRect().bottom
+    + Math.min(160, window.innerHeight * .22);
+  const section = pageSections.find(item => {
+    const bounds = item.getBoundingClientRect();
+    return bounds.top <= readingLine && bounds.bottom > readingLine;
+  });
+  highlightSection(section);
+}
+
+let scrollFrame;
+window.addEventListener('scroll', () => {
+  if (scrollFrame) return;
+  scrollFrame = requestAnimationFrame(() => {
+    scrollFrame = undefined;
+    highlightFromScroll();
+  });
+}, { passive: true });
+window.addEventListener('resize', highlightFromScroll);
+window.addEventListener('pageshow', highlightFromScroll);
+nav.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link) highlightSection(document.getElementById(link.hash.slice(1)));
+});
+window.addEventListener('hashchange', () => {
+  const target = pageSections.find(section => '#' + section.id === window.location.hash);
+  if (target) highlightSection(target);
+  else highlightFromScroll();
+});
+highlightFromScroll();
