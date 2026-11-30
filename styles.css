@@ -5,7 +5,7 @@
   --canvas: #f4f7fa;
   --accent-surface: #e2f3ef;
   --accent-ink: #075747;
-  --portrait-arch: 50% 50% .95rem .95rem / 38% 38% .95rem .95rem;
+  --portrait-arch: 10rem 10rem .55rem .55rem;
   --shadow: 0 4px 16px rgb(11 28 44 / 6%);
   --surface: #fff;
   --ink: #142b3c;
@@ -70,10 +70,6 @@ h1 em { display: block; font-style: normal; }
 .impact strong { display: block; font-size: clamp(1.15rem, 3vw, 1.95rem); color: var(--mint); }
 main .wrap > section { padding-block: clamp(2.5rem, 5vw, 4.4rem); border-bottom: 1px solid var(--line); }
 .case { display: grid; gap: 1.2rem; padding: clamp(1rem, 4vw, 2rem); margin-bottom: .9rem; background: var(--surface); border: 1px solid var(--line); border-radius: .75rem; }
-.case dl { display: grid; gap: .28rem .8rem; }
-.case dd { margin: 0 0 .35rem; color: var(--muted); }
-.case dt { font-weight: 750; }
-.case .result { color: var(--teal); font-weight: 750; }
 .note { font-size: .87rem; color: var(--muted); margin-top: .5rem; }
 #more-work { margin-top: 2.5rem; }
 .filters, .chips { display: flex; gap: .45rem; flex-wrap: wrap; padding: 0; list-style: none; }
@@ -107,7 +103,6 @@ details { margin-top: 1rem; }
   .impact, .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .impact { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .case { grid-template-columns: 1.2fr 1fr; align-items: start; }
-  .case dl { grid-template-columns: max-content 1fr; }
   .work-list li { grid-template-columns: minmax(13rem, 1fr) 1.6fr; }
 }
 @media (hover: hover) and (pointer: fine) {
@@ -168,21 +163,18 @@ nav a { padding-inline: .7rem; }
 .header nav a.nav-contact[aria-current="location"] { background: var(--mint); color: var(--navy); }
 
 .hero {
-  background: radial-gradient(ellipse at 80% 30%, #173b47 0%, #0b1c2c 64%);
+  background: radial-gradient(ellipse at 78% 22%, #16323f 0%, #0b1c2c 68%);
   padding-block: clamp(2.4rem, 5vw, 4rem) clamp(1.7rem, 4vw, 3rem);
 }
 .hero h1 { margin-bottom: .36em; text-wrap: balance; }
 .hero-role { color: #c4d7e0; max-width: 49ch; }
 .hero .availability { margin-top: 1rem; }
 .portrait-frame {
-  width: min(100%, 31rem);
+  width: min(100%, 27rem);
   justify-self: center;
-  padding: .45rem;
   border-radius: var(--portrait-arch);
   overflow: hidden;
-  background: linear-gradient(140deg, #37636b, #152d3b 65%);
-  border: 1px solid #547680;
-  box-shadow: 0 18px 44px rgb(0 0 0 / 24%);
+  box-shadow: 0 14px 32px rgb(0 0 0 / 17%);
 }
 .impact { gap: .75rem; margin-top: clamp(1.25rem, 4vw, 2.5rem); }
 .impact li {
@@ -197,7 +189,6 @@ nav a { padding-inline: .7rem; }
 /* Content hierarchy */
 .case { box-shadow: var(--shadow); border-radius: 1rem; }
 .case h3 { font-size: clamp(1.25rem, 2.5vw, 1.55rem); }
-.case .result { background: var(--accent-surface); color: var(--accent-ink); padding: .3rem .55rem; border-radius: .35rem; }
 .case-flow { background: linear-gradient(145deg, #162f40, #0b1c2c); }
 .case-flow li { border-inline-start: 2px solid #65b9ab; }
 .work-list { padding-inline: .85rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--surface); }
@@ -270,4 +261,32 @@ nav a { padding-inline: .7rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .work-card { transition: box-shadow .18s ease, border-color .18s ease; }
+}
+
+/* Case-study reading order and result emphasis */
+.case-details { display: grid; gap: .5rem; }
+.case-detail {
+  display: grid;
+  grid-template-columns: minmax(6.6rem, .3fr) minmax(0, 1fr);
+  gap: .4rem .85rem;
+  align-items: baseline;
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--teal);
+  border-radius: .5rem;
+  background: var(--canvas);
+}
+.case-detail dt { color: var(--teal); font-size: .84rem; font-weight: 750; }
+.case-detail dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+.case-build { border-inline-start-width: 4px; }
+.case-stack dd { font-size: .9rem; }
+.case-outcome { background: var(--accent-surface); border-color: var(--teal); }
+.case-outcome dt, .case-outcome dd { color: var(--accent-ink); font-weight: 700; }
+.case-copy > a { display: inline-block; margin-top: .7rem; }
+.case-flow h4 { margin: .32rem 0 0; font-size: 1.12rem; line-height: 1.25; }
+@media (max-width: 43.99rem) {
+  .hero { background: linear-gradient(155deg, #142e3c, #0b1c2c 60%); }
+  .portrait-frame { width: min(100%, 23rem); --portrait-arch: 8rem 8rem .55rem .55rem; }
+  #work { border-top: 3px solid var(--teal); }
+  .case-detail { grid-template-columns: minmax(0, 1fr); gap: .2rem; }
 }
