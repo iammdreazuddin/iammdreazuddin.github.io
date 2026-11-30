@@ -158,9 +158,6 @@ nav a { padding-inline: .7rem; }
   background: var(--accent-surface);
 }
 .header nav a[aria-current="location"] { box-shadow: inset 0 -2px 0 var(--teal); }
-.header nav a.nav-contact { background: var(--navy); color: #f5fbfc; }
-.header nav a.nav-contact:hover,
-.header nav a.nav-contact[aria-current="location"] { background: var(--mint); color: var(--navy); }
 
 .hero {
   background: radial-gradient(ellipse at 78% 22%, #16323f 0%, #0b1c2c 68%);
