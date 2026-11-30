@@ -297,3 +297,28 @@ nav a { padding-inline: .7rem; }
   .header nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   :root { scroll-padding-top: 10.5rem; }
 }
+
+.skills-grid > .skill-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+}
+.skill-card h3 { margin: 0 0 .45rem; font-size: clamp(1.12rem, 2vw, 1.35rem); }
+.skill-card p { max-width: 52ch; margin-bottom: .85rem; color: var(--muted); }
+.skill-card .chips { margin-bottom: .9rem; }
+.skill-card .chips li { font-size: .84rem; }
+.skill-example {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 44px;
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  font-size: .87rem;
+  font-weight: 650;
+}
+.skill-example span { text-decoration: none; }
+.case:target { border-color: var(--teal); }
