@@ -13,7 +13,7 @@ filters.addEventListener('click', event => {
     entry.hidden = selected.dataset.filter !== 'All'
       && entry.dataset.category !== selected.dataset.filter;
   });
-  status.textContent = entries.filter(entry => !entry.hidden).length + ' projects shown.';
+  status.textContent = entries.filter(entry => !entry.hidden).length + ' work examples';
 });
 
 const navigation = [...document.querySelectorAll('nav a')];
