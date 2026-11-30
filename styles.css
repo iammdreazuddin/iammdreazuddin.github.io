@@ -322,3 +322,34 @@ nav a { padding-inline: .7rem; }
 }
 .skill-example span { text-decoration: none; }
 .case:target { border-color: var(--teal); }
+
+.credentials-grid { align-items: start; }
+.credentials-grid > div { display: grid; gap: .65rem; min-width: 0; }
+.credentials-grid h3 { margin: 0 0 .15rem; }
+.credential-card {
+  display: grid;
+  gap: .35rem;
+  padding: .9rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  overflow-wrap: anywhere;
+}
+.credential-card h4 { margin: 0; font-size: 1.04rem; line-height: 1.35; }
+.credential-card p { margin: 0; color: var(--muted); font-size: .92rem; }
+.credential-card .education-major { color: var(--ink); }
+.credential-card .credential-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem .7rem;
+  font-size: .84rem;
+}
+.credential-meta strong {
+  padding: .1rem .45rem;
+  border-radius: .3rem;
+  background: var(--accent-surface);
+  color: var(--accent-ink);
+  font-variant-numeric: tabular-nums;
+}
+.credential-card a, #education > a { justify-self: start; font-size: .88rem; }
