@@ -5,6 +5,7 @@
   --canvas: #f4f7fa;
   --accent-surface: #e2f3ef;
   --accent-ink: #075747;
+  --portrait-arch: 50% 50% .95rem .95rem / 38% 38% .95rem .95rem;
   --shadow: 0 4px 16px rgb(11 28 44 / 6%);
   --surface: #fff;
   --ink: #142b3c;
@@ -58,7 +59,7 @@ nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(
 h1 em { display: block; font-style: normal; }
 .intro { font-size: 1.18rem; max-width: 52ch; }
 .availability { color: var(--mint); font-weight: 650; }
-.portrait { width: 100%; border-radius: .85rem; background: #162737; }
+.portrait { width: 100%; border-radius: inherit; background: #162737; }
 .actions, .social { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.2rem; }
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem .95rem; border-radius: .4rem; border: 1px solid currentColor; font-weight: 700; text-decoration: none; }
 .button:hover { text-decoration: underline; }
@@ -177,7 +178,8 @@ nav a { padding-inline: .7rem; }
   width: min(100%, 31rem);
   justify-self: center;
   padding: .45rem;
-  border-radius: 1.15rem;
+  border-radius: var(--portrait-arch);
+  overflow: hidden;
   background: linear-gradient(140deg, #37636b, #152d3b 65%);
   border: 1px solid #547680;
   box-shadow: 0 18px 44px rgb(0 0 0 / 24%);
