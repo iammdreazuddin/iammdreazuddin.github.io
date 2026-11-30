@@ -17,6 +17,7 @@ filters.addEventListener('click', event => {
 });
 
 const navigation = [...document.querySelectorAll('nav a')];
+const sections = navigation.map(link => document.querySelector(link.hash));
 const header = document.querySelector('.header');
 let frame = 0;
 
@@ -30,10 +31,9 @@ function highlight(link) {
 function highlightFromScroll() {
   frame = 0;
   const readingLine = header.getBoundingClientRect().bottom + 100;
-  const active = navigation.find(link => {
-    const section = document.querySelector(link.hash);
-    const bounds = section.getBoundingClientRect();
-    return bounds.top <= readingLine && bounds.bottom > readingLine;
+  let active;
+  sections.forEach((section, index) => {
+    if (section.getBoundingClientRect().top <= readingLine) active = navigation[index];
   });
   highlight(active);
 }
