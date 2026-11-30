@@ -1,80 +1,47 @@
-const menu = document.querySelector('.menu-toggle');
-const nav = document.querySelector('#navigation');
-const mobile = window.matchMedia('(max-width: 760px)');
-function syncMenu() {
-  menu.hidden = !mobile.matches;
-  menu.setAttribute('aria-expanded', 'false');
-  nav.hidden = mobile.matches;
-}
-syncMenu();
-mobile.addEventListener('change', syncMenu);
-menu.addEventListener('click', () => {
-  const expanded = menu.getAttribute('aria-expanded') !== 'true';
-  menu.setAttribute('aria-expanded', String(expanded));
-  nav.hidden = !expanded;
-});
-nav.addEventListener('click', event => {
-  if (mobile.matches && event.target.closest('a')) syncMenu();
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && mobile.matches && !nav.hidden) {
-    syncMenu();
-    menu.focus();
-  }
-});
-const filters = [...document.querySelectorAll('[data-filter]')];
-const projects = [...document.querySelectorAll('#projects [data-category]')];
-filters.forEach(button => button.addEventListener('click', () => {
-  filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
-  projects.forEach(project => project.hidden = button.dataset.filter !== 'all' && project.dataset.category !== button.dataset.filter);
-  document.querySelector('#project-count').textContent = `${projects.filter(project => !project.hidden).length} projects shown`;
-}));
+const filters = document.querySelector('.filters');
+const entries = [...document.querySelectorAll('.work-list [data-category]')];
+const status = document.querySelector('#filter-status');
 
-const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
-const pageSections = [...document.querySelectorAll('.content-wrap > section[id]')];
-let currentSection;
+filters.hidden = false;
+filters.addEventListener('click', event => {
+  const selected = event.target.closest('[data-filter]');
+  if (!selected) return;
+  filters.querySelectorAll('button').forEach(button => {
+    button.setAttribute('aria-pressed', String(button === selected));
+  });
+  entries.forEach(entry => {
+    entry.hidden = selected.dataset.filter !== 'All'
+      && entry.dataset.category !== selected.dataset.filter;
+  });
+  status.textContent = entries.filter(entry => !entry.hidden).length + ' projects shown.';
+});
 
-function highlightSection(section) {
-  if (section === currentSection) return;
-  currentSection?.classList.remove('is-current');
-  currentSection = section;
-  currentSection?.classList.add('is-current');
-  navLinks.forEach(link => {
-    if (section && link.hash === '#' + section.id) {
-      link.setAttribute('aria-current', 'location');
-    } else {
-      link.removeAttribute('aria-current');
-    }
+const navigation = [...document.querySelectorAll('nav a')];
+const header = document.querySelector('.header');
+let frame = 0;
+
+function highlight(link) {
+  navigation.forEach(item => {
+    if (item === link) item.setAttribute('aria-current', 'location');
+    else item.removeAttribute('aria-current');
   });
 }
 
 function highlightFromScroll() {
-  const readingLine = document.querySelector('.site-header').getBoundingClientRect().bottom
-    + Math.min(160, window.innerHeight * .22);
-  const section = pageSections.find(item => {
-    const bounds = item.getBoundingClientRect();
+  frame = 0;
+  const readingLine = header.getBoundingClientRect().bottom + 100;
+  const active = navigation.find(link => {
+    const section = document.querySelector(link.hash);
+    const bounds = section.getBoundingClientRect();
     return bounds.top <= readingLine && bounds.bottom > readingLine;
   });
-  highlightSection(section);
+  highlight(active);
 }
 
-let scrollFrame;
 window.addEventListener('scroll', () => {
-  if (scrollFrame) return;
-  scrollFrame = requestAnimationFrame(() => {
-    scrollFrame = undefined;
-    highlightFromScroll();
-  });
+  if (!frame) frame = requestAnimationFrame(highlightFromScroll);
 }, { passive: true });
 window.addEventListener('resize', highlightFromScroll);
 window.addEventListener('pageshow', highlightFromScroll);
-nav.addEventListener('click', event => {
-  const link = event.target.closest('a[href^="#"]');
-  if (link) highlightSection(document.getElementById(link.hash.slice(1)));
-});
-window.addEventListener('hashchange', () => {
-  const target = pageSections.find(section => '#' + section.id === window.location.hash);
-  if (target) highlightSection(target);
-  else highlightFromScroll();
-});
+window.addEventListener('hashchange', highlightFromScroll);
 highlightFromScroll();
