@@ -352,4 +352,17 @@ nav a { padding-inline: .7rem; }
   color: var(--accent-ink);
   font-variant-numeric: tabular-nums;
 }
-.credential-card a, #education > a { justify-self: start; font-size: .88rem; }
+.credential-card a, .credentials-link a { justify-self: start; font-size: .88rem; }
+
+.credentials-link { margin-top: .65rem; }
+@media (min-width: 44rem) {
+  .credentials-grid {
+    align-items: stretch;
+    row-gap: .65rem;
+  }
+  .credentials-grid > div {
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+  }
+  .credential-card { align-content: start; }
+}
